@@ -1,0 +1,17 @@
+# Node.js
+node_modules/
+coverage/
+npm-debug.log
+
+# Environment variables
+.env
+.env.*
+
+# Terraform
+Terraform/.terraform/
+Terraform/terraform.tfstate
+Terraform/terraform.tfstate.*
+Terraform/*.tfvars
+
+# OS
+.DS_Store
